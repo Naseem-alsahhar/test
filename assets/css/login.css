@@ -1,0 +1,142 @@
+.Login-Register-part{
+    margin: 56px 70px 70px 70px;
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+.login-part{
+    border-radius: 20px;
+    border: solid 1px #EAEAEA;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: 609px;
+    padding: 30px ;
+}
+.login-part h1{
+    text-align: left;
+    padding: 0px 30px 0px 30px; 
+    font-family: "Exo", sans-serif;
+    color: #000000;
+}
+.login-part p{
+        font-family: "Jost", sans-serif;
+        font-size: 18px;
+        color: #000000;
+}
+.login-part .orange{
+    width: 549px;
+   
+}
+    .input{
+        margin-top: 10.5px ;
+        max-width: 609px;
+        height: 48px;
+        padding: 10.5px 16px 10.5px 16px;
+        font-family: "Jost", sans-serif;
+        color: #9D9D9D;
+        font-size: 18px;
+        border-radius: 8px;
+        border: solid 1px #9D9D9D;
+    }
+    .Remember-me{
+        display: flex;
+        justify-content: flex-start;
+        gap: 4px;
+    }
+
+.Register-part{
+    border-radius: 20px;
+    border: solid 1px #EAEAEA;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: 609px;
+    padding: 30px ;
+
+}
+.Register-part h1
+{
+    text-align: left;
+    padding: 0px 30px 30px 30px ;
+    font-family: "Exo", sans-serif;
+    color: #000000;
+}
+.Register-part .orange{
+    width: 549px;
+    margin-top: 20px;
+
+}
+
+ /*__________________________________________________________________________*/
+
+
+@media screen and (max-width: 991px) and (min-width: 300px) {
+
+.Login-Register-part{
+    margin: 56px auto 70px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.login-part{
+    border-radius: 20px;
+    border: solid 1px #EAEAEA;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: 100%;
+    padding: 30px ;
+    margin: auto;
+    text-align: center;
+}
+.login-part p{
+        font-family: "Jost", sans-serif;
+        font-size: 18px;
+        color: #000000;
+        margin-top: 20px;
+        text-align: left;
+}
+
+.Register-part{
+    border-radius: 20px;
+    border: solid 1px #EAEAEA;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: 100%;
+    padding: 30px ;
+    margin: auto;
+    text-align: center;
+}
+.input{
+        margin-top: 10.5px ;
+        max-width: 100%;
+        height: 48px;
+        padding: 10.5px 16px 10.5px 16px;
+        font-family: "Jost", sans-serif;
+        color: #9D9D9D;
+        font-size: 18px;
+        border-radius: 8px;
+        border: solid 1px #9D9D9D;
+        margin-top: 20px;
+        
+    }
+    .Remember-me{
+        display: flex;
+        justify-content: flex-start;
+        gap: 4px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+}
+
+
+
+
+
+
